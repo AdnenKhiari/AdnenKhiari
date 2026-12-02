@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Adnen Khiari</h1>
-<h3 align="center">Data Science | Software Engineering Student</h3>
+<h3 align="center">Data Scienctist | Software Engineering </h3>
 
 - 🌱 I’m currently learning **Machine learning , Data Science , Data Analytics and Cloud technologies**
 
